@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "leaflet/dist/leaflet.css";
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR",
+    sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+#__next,
+body > div {
+  height: 100%;
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  background: #e2e8f0;
+}
+
+/* Cluster default style override (react-leaflet-cluster uses leaflet.markercluster) */
+.marker-cluster-small,
+.marker-cluster-medium,
+.marker-cluster-large {
+  background-clip: padding-box;
+  border-radius: 9999px;
+}
+.marker-cluster div {
+  font-weight: 600;
+  color: white;
+  background: rgba(37, 99, 235, 0.85);
+  border-radius: 9999px;
+}
+.marker-cluster span {
+  line-height: 30px;
+}
+
+.facility-pin {
+  border-radius: 9999px;
+  border: 2px solid white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
